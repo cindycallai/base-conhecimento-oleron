@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 // @ts-check
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
@@ -33,3 +34,16 @@ const sidebars = {
 };
 
 export default sidebars;
+=======
+module.exports = {
+  tutorialSidebar: [
+    'cadastro-cliente',
+    'lancamento-nota',
+    {
+      type: 'category',
+      label: 'Financeiro',
+      items: ['grupos-insumos', 'plano-contas'],
+    },
+  ],
+};
+>>>>>>> 69eb48fa30711bb9ec04b9cfe27159c68c39f1ef
